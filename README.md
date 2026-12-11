@@ -2,18 +2,13 @@
 
 # World Happiness Analytics
 
-Caso de estudio sobre bienestar mundial: 2.116 registros históricos, 147 países en el corte principal y correlación de apoyo social de 0,812. [Notebook](notebooks/analisis_felicidad.ipynb) · [Informe ejecutivo](reports/informe_ejecutivo_felicidad.pdf). Los resultados son exploratorios y no implican causalidad.
+**¿Qué factores se asocian con el bienestar entre países y cómo han cambiado las puntuaciones?** Analicé 2.116 registros históricos del World Happiness Report y estudié 147 países en el corte 2023–2025.
 
-**English:** Exploratory analysis of global well-being, socioeconomic factors and changes over time.
+**Hallazgo principal:** el apoyo social mostró la mayor correlación observada con la puntuación (**r = 0,812**), entre los 145 países con los factores completos. La asociación no implica causalidad. Para comparar periodos, mantuve los mismos 144 países en ambos cortes.
 
-[Portafolio profesional](https://github.com/EddySantanaBootcamp3)
+[Notebook reproducible](notebooks/analisis_felicidad.ipynb) · [Informe ejecutivo](reports/informe_ejecutivo_felicidad.pdf) · [Portafolio](https://github.com/EddySantanaBootcamp3)
 
----
-
-
-![La llave de la felicidad: análisis exploratorio del bienestar mundial](reports/figures/banner_readme.png)
-
-Proyecto individual de análisis exploratorio de datos realizado con Python.
+*English: Exploratory study of global well-being, its socioeconomic correlates and changes over time.*
 
 ## Objetivo
 
